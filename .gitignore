@@ -1,0 +1,31 @@
+# General
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+.env
+__pycache__/
+*.pyc
+build/
+dist/
+node_modules/
+.envrc
+*.log
+
+# Python
+.venv/
+.venv*/
+pip-wheel-metadata/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# DVC (optional; uncomment if used)
+#.dvc/
